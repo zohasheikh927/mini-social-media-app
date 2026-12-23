@@ -1,0 +1,15 @@
+{
+  "name": "mini-social-app",
+  "version": "1.0.0",
+  "description": "A simple social media app with profiles, posts, comments, likes and follows",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

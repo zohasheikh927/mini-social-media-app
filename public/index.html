@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniSocial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MiniSocial</h1>
+    <nav id="nav" hidden>
+      <a href="#/">Home</a>
+      <a href="#/following">Following</a>
+      <a href="#/users">People</a>
+      <a href="#/me">My Profile</a>
+      <button id="logout">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <p id="message" hidden></p>
+
+    <!-- Shown when logged out -->
+    <form id="auth" class="card" hidden>
+      <h2>Welcome</h2>
+      <input id="username" placeholder="Username" autocomplete="username" required>
+      <input id="password" type="password" placeholder="Password (min 6)" autocomplete="current-password" required>
+      <button value="login">Login</button>
+      <button value="register" class="secondary">Register</button>
+    </form>
+
+    <!-- Filled by app.js when logged in -->
+    <div id="page"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
